@@ -1,6 +1,6 @@
 {
- "name": "한눈에 쏙 ○○교육행정달력",
- "short_name": "○○교육행정달력",
+ "name": "한눈에 쏙 경남교육행정달력",
+ "short_name": "경남교육행정달력",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
